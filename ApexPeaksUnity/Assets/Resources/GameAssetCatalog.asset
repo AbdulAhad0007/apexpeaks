@@ -1,0 +1,370 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43fd06c9c8980004c85bd018245af554, type: 3}
+  m_Name: GameAssetCatalog
+  m_EditorClassIdentifier: 
+  vehicles:
+  - key: ambulance
+    prefab: {fileID: 919132149155446097, guid: 3b50edfad18ea2d43abc2fd6c7252823, type: 3}
+  - key: delivery-flat
+    prefab: {fileID: 919132149155446097, guid: 24f003a4ca46221429db9269a3f1ffde, type: 3}
+  - key: delivery
+    prefab: {fileID: 919132149155446097, guid: 73f20eae0658f56459bf1acec6cd7dca, type: 3}
+  - key: firetruck
+    prefab: {fileID: 919132149155446097, guid: 803c0edc3e7893147bfc85c14b1de853, type: 3}
+  - key: garbage-truck
+    prefab: {fileID: 919132149155446097, guid: 6986de2c801edfb4890bc8616c8f7b5e, type: 3}
+  - key: hatchback-sports
+    prefab: {fileID: 919132149155446097, guid: f0c52dc0643aea7439ac9f1156cd77f6, type: 3}
+  - key: police
+    prefab: {fileID: 919132149155446097, guid: cfaf7f917d7cb0f4fb4cd97ad59a0820, type: 3}
+  - key: race-future
+    prefab: {fileID: 919132149155446097, guid: 82b1ab66972c86a44ae199ce2c33f504, type: 3}
+  - key: race
+    prefab: {fileID: 919132149155446097, guid: 25c5ded27ca48e8478b68d3c7359dbde, type: 3}
+  - key: raceCarGreen
+    prefab: {fileID: 919132149155446097, guid: 5750a53b92f92d74b85c61f19e61d6a3, type: 3}
+  - key: raceCarOrange
+    prefab: {fileID: 919132149155446097, guid: 1ae8003e966f3ea4e86358d0f8768050, type: 3}
+  - key: raceCarRed
+    prefab: {fileID: 919132149155446097, guid: ca13279d85b419b48912ca7b4a25668f, type: 3}
+  - key: raceCarWhite
+    prefab: {fileID: 919132149155446097, guid: eaad1c8770f03c545a5e2f47ae0e4a7d, type: 3}
+  - key: sedan-sports
+    prefab: {fileID: 919132149155446097, guid: d00c0b5b17e8d79429628fc5904fb1e7, type: 3}
+  - key: sedan
+    prefab: {fileID: 919132149155446097, guid: e9c9ffbfa2449fe4ab48bd7a689aba09, type: 3}
+  - key: suv-luxury
+    prefab: {fileID: 919132149155446097, guid: b1bfdecd54c782f4f83236c219903647, type: 3}
+  - key: suv
+    prefab: {fileID: 919132149155446097, guid: dfb0f69e36f613c4fa5349948abdc868, type: 3}
+  - key: taxi
+    prefab: {fileID: 919132149155446097, guid: 95113a6455bdc2544ab6c3863d4aca56, type: 3}
+  - key: tractor-police
+    prefab: {fileID: 919132149155446097, guid: dab881b60c7e932409c25ef01f7aad92, type: 3}
+  - key: tractor-shovel
+    prefab: {fileID: 919132149155446097, guid: 64b72f8586cb6594eacc00c2acf09473, type: 3}
+  - key: tractor
+    prefab: {fileID: 919132149155446097, guid: ce6add3df3e0a9943b238c212aa52402, type: 3}
+  - key: truck-flat
+    prefab: {fileID: 919132149155446097, guid: ec0b985f30cf2ff4295a3767a0ef1933, type: 3}
+  - key: truck
+    prefab: {fileID: 919132149155446097, guid: 6e84b3ddf3c4e03489deb0d5adb4b6c9, type: 3}
+  - key: van
+    prefab: {fileID: 919132149155446097, guid: 89e118cb761bb2349b31fe057f3bc261, type: 3}
+  - key: wheel-dark
+    prefab: {fileID: 919132149155446097, guid: 154098c90723a204cb2c10ee0051764f, type: 3}
+  - key: wheel-default
+    prefab: {fileID: 919132149155446097, guid: 73fdf1638f08eed4db928a63884bb24a, type: 3}
+  - key: wheel-racing
+    prefab: {fileID: 919132149155446097, guid: cedbf346d0a0d4246811c28041a0bb37, type: 3}
+  - key: wheel-tractor-back
+    prefab: {fileID: 919132149155446097, guid: d2411a2aedad50245860e122348fc2a5, type: 3}
+  - key: wheel-tractor-front
+    prefab: {fileID: 919132149155446097, guid: b506cd3333751ac4c92344517834c9c6, type: 3}
+  - key: wheel-truck
+    prefab: {fileID: 919132149155446097, guid: 302d2420f8c3903478b0b33f50127b0b, type: 3}
+  characters:
+  - key: character-female-a
+    prefab: {fileID: 919132149155446097, guid: 3fbdb99fa27770d4f8ebce7f08b41c89, type: 3}
+  - key: character-female-b
+    prefab: {fileID: 919132149155446097, guid: 681c841da56f29f448fe81d77a4074d9, type: 3}
+  - key: character-male-a
+    prefab: {fileID: 919132149155446097, guid: 166ab101f0f70d34380ea23f937864bb, type: 3}
+  - key: character-male-b
+    prefab: {fileID: 919132149155446097, guid: cd16eddb98931a346ae9d522e67ae1c6, type: 3}
+  npcs:
+  - key: character-employee
+    prefab: {fileID: 919132149155446097, guid: 242bed15b0d8e8141a25f339c8eb3175, type: 3}
+  - key: character-female-c
+    prefab: {fileID: 919132149155446097, guid: 5ba4ed69356c3b64d95e5b60b501003d, type: 3}
+  - key: character-female-d
+    prefab: {fileID: 919132149155446097, guid: 26c1b81c9cc2fa44d93ffd211f58663c, type: 3}
+  - key: character-female-e
+    prefab: {fileID: 919132149155446097, guid: b0eea7237d8868948b11de84dfc36b4b, type: 3}
+  - key: character-female-f
+    prefab: {fileID: 919132149155446097, guid: 71f63996e6bb4dc40a1a98f2ec458a05, type: 3}
+  - key: character-male-c
+    prefab: {fileID: 919132149155446097, guid: ac81670b5a70bfd4c9d3cc83d84a1cd1, type: 3}
+  - key: character-male-d
+    prefab: {fileID: 919132149155446097, guid: d552e42371a171540a379b077f837ba0, type: 3}
+  - key: character-male-e
+    prefab: {fileID: 919132149155446097, guid: 24bfd742c560b3b45bbd236873c0e09d, type: 3}
+  - key: character-male-f
+    prefab: {fileID: 919132149155446097, guid: fc678601d02ffe945ac0d3f1fba109a6, type: 3}
+  roads:
+  - key: bridge-pillar
+    prefab: {fileID: 919132149155446097, guid: c51e1f930ae519641b50bb84f671c8db, type: 3}
+  - key: construction-barrier
+    prefab: {fileID: 919132149155446097, guid: c95471fe27c6e8b40ac69ebb733d19bc, type: 3}
+  - key: construction-cone
+    prefab: {fileID: 919132149155446097, guid: a86652494cf43124bb760ae9cb06b975, type: 3}
+  - key: light-curved-double
+    prefab: {fileID: 919132149155446097, guid: e3d436ea144f3b34784663e3598ca331, type: 3}
+  - key: light-curved
+    prefab: {fileID: 919132149155446097, guid: b924cfe6f52cf8e40bb25aed0f9b0f4e, type: 3}
+  - key: road-bend
+    prefab: {fileID: 919132149155446097, guid: 27c1ab24ec60a6c45a066cc5acb77710, type: 3}
+  - key: road-bridge
+    prefab: {fileID: 919132149155446097, guid: 9c2a9dfbd6754c44fac6d7b19437ef9d, type: 3}
+  - key: road-crossing
+    prefab: {fileID: 919132149155446097, guid: 2ccd3b6bed56fcf45b4e7eacbe24b006, type: 3}
+  - key: road-crossroad
+    prefab: {fileID: 919132149155446097, guid: 9c3527bcb415cea48ba3e45ba740a18f, type: 3}
+  - key: road-curve
+    prefab: {fileID: 919132149155446097, guid: 84dbe70c04177ec46857304d730817ec, type: 3}
+  - key: road-intersection
+    prefab: {fileID: 919132149155446097, guid: 523ba94ddfad39144adeb70d1bf339dd, type: 3}
+  - key: road-roundabout
+    prefab: {fileID: 919132149155446097, guid: c7d6d5265293899448a2c00f62798416, type: 3}
+  - key: road-straight
+    prefab: {fileID: 919132149155446097, guid: 4b3ca566aa9310d4cbc8a3ddc6323c75, type: 3}
+  - key: sign-highway
+    prefab: {fileID: 919132149155446097, guid: 118bcfae2fb75234f9bc4168d534929d, type: 3}
+  buildings:
+  - key: com_building-a
+    prefab: {fileID: 919132149155446097, guid: 14bc0289649d8244aac74a8a38353f59, type: 3}
+  - key: com_building-b
+    prefab: {fileID: 919132149155446097, guid: d1490de067b10864cbf44976644c5210, type: 3}
+  - key: com_building-c
+    prefab: {fileID: 919132149155446097, guid: 2a7805f0c2ae030439ae85393c2c164b, type: 3}
+  - key: com_building-d
+    prefab: {fileID: 919132149155446097, guid: 90ca460efd48624489296f558a2217aa, type: 3}
+  - key: com_building-e
+    prefab: {fileID: 919132149155446097, guid: aecd5b0e929533244927c4f2db4e1140, type: 3}
+  - key: com_building-f
+    prefab: {fileID: 919132149155446097, guid: 4326c0854f23e7546941ecac53fdc862, type: 3}
+  - key: com_building-skyscraper-a
+    prefab: {fileID: 919132149155446097, guid: c7aa8fbcb82e75945a898d322dd3554b, type: 3}
+  - key: com_building-skyscraper-b
+    prefab: {fileID: 919132149155446097, guid: 589208159bff4be40be221608c785eb7, type: 3}
+  - key: com_detail-awning-wide
+    prefab: {fileID: 919132149155446097, guid: 47e7c94d1abb28a42a7522e07d462199, type: 3}
+  - key: com_detail-parasol-a
+    prefab: {fileID: 919132149155446097, guid: da42ee0c7039667489d650b942b6dfd4, type: 3}
+  - key: ind_building-a
+    prefab: {fileID: 919132149155446097, guid: 63a03b80ae08eeb4c90275fac70e2a84, type: 3}
+  - key: ind_building-b
+    prefab: {fileID: 919132149155446097, guid: 4838f47e09bb27a47bbb6c2408dbd4ce, type: 3}
+  - key: ind_building-c
+    prefab: {fileID: 919132149155446097, guid: 69906bae18889c44ab74f5fcf9cee8e1, type: 3}
+  - key: ind_building-d
+    prefab: {fileID: 919132149155446097, guid: 5f31e18dd7c7288499c9d015bceadaf2, type: 3}
+  - key: ind_chimney-large
+    prefab: {fileID: 919132149155446097, guid: 74d256df2da520241a0b3607ed27ff1a, type: 3}
+  - key: ind_detail-tank
+    prefab: {fileID: 919132149155446097, guid: 16958c6ee6b2a594990456b0d0c8ab5a, type: 3}
+  - key: sub_building-type-a
+    prefab: {fileID: 919132149155446097, guid: 33b7401a0e7788d42a74131818a8bcc8, type: 3}
+  - key: sub_building-type-b
+    prefab: {fileID: 919132149155446097, guid: 9ad3da7d64c5fdf4e9b1ab7ffebf090d, type: 3}
+  - key: sub_building-type-c
+    prefab: {fileID: 919132149155446097, guid: 2a9ad641e07ddd7418c52703b0707e7d, type: 3}
+  - key: sub_building-type-d
+    prefab: {fileID: 919132149155446097, guid: 72e7d5bc5cb36e5408bdfde3200ce146, type: 3}
+  - key: sub_building-type-e
+    prefab: {fileID: 919132149155446097, guid: 2e58491e0dce3c146ba029d632c8b680, type: 3}
+  - key: sub_building-type-f
+    prefab: {fileID: 919132149155446097, guid: 4cf8797054156df4e965b1564dc89fa2, type: 3}
+  - key: sub_fence
+    prefab: {fileID: 919132149155446097, guid: fb20930a3d7d70249b5a43dca8bbd190, type: 3}
+  shops:
+  - key: burger
+    prefab: {fileID: 919132149155446097, guid: 11f474eab8ee3f249a86b49bbe289998, type: 3}
+  - key: cash-register
+    prefab: {fileID: 919132149155446097, guid: 65bcd0708598f3941a63220f376bf9c0, type: 3}
+  - key: cup-coffee
+    prefab: {fileID: 919132149155446097, guid: 727ed9d023c2ac843b24cf00ef0a0026, type: 3}
+  - key: display-bread
+    prefab: {fileID: 919132149155446097, guid: d183f364bd2ad474896842453cea97fa, type: 3}
+  - key: display-fruit
+    prefab: {fileID: 919132149155446097, guid: ef8df51491d64ba4f905a6c446a77c61, type: 3}
+  - key: freezer
+    prefab: {fileID: 919132149155446097, guid: 6a38de1e41cdcd0459859d4769214c88, type: 3}
+  - key: fries
+    prefab: {fileID: 919132149155446097, guid: 8868351c253741746ae3f27e2c353c3d, type: 3}
+  - key: pizza
+    prefab: {fileID: 919132149155446097, guid: 1ab70f19f34a40943bee1808f3cf51fb, type: 3}
+  - key: sandwich
+    prefab: {fileID: 919132149155446097, guid: 287c7f69afe74744e8b12ccf2da2521f, type: 3}
+  - key: shelf-bags
+    prefab: {fileID: 919132149155446097, guid: 1a4f40d9527b88840831a3526dbec211, type: 3}
+  - key: shelf-boxes
+    prefab: {fileID: 919132149155446097, guid: 1c2c993f562ceab4ea714728c0b85df7, type: 3}
+  - key: shopping-cart
+    prefab: {fileID: 919132149155446097, guid: 624bcff88bf513a4581bc61eeeee4e83, type: 3}
+  - key: soda-can
+    prefab: {fileID: 919132149155446097, guid: f697227a3a254004a9bdf15816797b06, type: 3}
+  garages:
+  - key: bannerTowerRed
+    prefab: {fileID: 919132149155446097, guid: 24641a725fa758646a5653ed01739d8c, type: 3}
+  - key: barrierRed
+    prefab: {fileID: 919132149155446097, guid: 2e8b3bad0cf426b4fb5579733e0217de, type: 3}
+  - key: barrierWhite
+    prefab: {fileID: 919132149155446097, guid: 84dd6cea2de3411448d94913609010e8, type: 3}
+  - key: flagCheckers
+    prefab: {fileID: 919132149155446097, guid: 2c14386e2a7dbaf40ae7df155a2d959a, type: 3}
+  - key: lightPostLarge
+    prefab: {fileID: 919132149155446097, guid: 9f930f1536709a7418c322057fdbd378, type: 3}
+  - key: pitsGarage
+    prefab: {fileID: 919132149155446097, guid: f050b47e90b5a5148b5d7dc34eca2dab, type: 3}
+  - key: pitsOffice
+    prefab: {fileID: 919132149155446097, guid: c47b5c6ed58a1534cb261360e93f03e1, type: 3}
+  vegetation:
+  - key: boulder_01
+    prefab: {fileID: 919132149155446097, guid: eb49fb5f7c11b0d47867fd44c8bbfb12, type: 3}
+  - key: bridge_stone
+    prefab: {fileID: 919132149155446097, guid: 77f224bc03235814bb149c45c5b4d3c9, type: 3}
+  - key: bridge_wood
+    prefab: {fileID: 919132149155446097, guid: e162a0a263f1b5040a01e9356939163b, type: 3}
+  - key: cactus_short
+    prefab: {fileID: 919132149155446097, guid: 5ecd189985fdd594da219910c1b7224a, type: 3}
+  - key: cactus_tall
+    prefab: {fileID: 919132149155446097, guid: a64c7715a9c531e449326e8473a40ed9, type: 3}
+  - key: campfire_stones
+    prefab: {fileID: 919132149155446097, guid: 106ba6ac75571254db637e76ce586978, type: 3}
+  - key: fir_sapling
+    prefab: {fileID: 919132149155446097, guid: e06e2dfd99da1db4db883457ded378d2, type: 3}
+  - key: log_stack
+    prefab: {fileID: 919132149155446097, guid: 75cc918e17abeff48b032ccbd9caf199, type: 3}
+  - key: plant_bushDetailed
+    prefab: {fileID: 919132149155446097, guid: d0d1649faae32514bb366ecea9f58fd2, type: 3}
+  - key: rock_07
+    prefab: {fileID: 919132149155446097, guid: 9e6ee6540bcaf8c41bad3f1eafe2d39e, type: 3}
+  - key: rock_largeA
+    prefab: {fileID: 919132149155446097, guid: 422d5398481f04d468e21aa99a803711, type: 3}
+  - key: rock_tallA
+    prefab: {fileID: 919132149155446097, guid: 6d6f79e689cbfc04fae063ecda969b4d, type: 3}
+  - key: stone_largeA
+    prefab: {fileID: 919132149155446097, guid: 56a526dfe88f711479d1fd3fd050cb15, type: 3}
+  - key: tent_detailedOpen
+    prefab: {fileID: 919132149155446097, guid: 41110c00248f24d46a4d292f448d9a35, type: 3}
+  - key: tree_detailed
+    prefab: {fileID: 919132149155446097, guid: 1a26a9a588e736240b082a10b08f7b9f, type: 3}
+  - key: tree_oak
+    prefab: {fileID: 919132149155446097, guid: 2ba2442b72bda4047adb9b04cf5afa8a, type: 3}
+  - key: tree_oak_fall
+    prefab: {fileID: 919132149155446097, guid: 6ba804803fc452e4a9fd7499a307040d, type: 3}
+  - key: tree_palmBend
+    prefab: {fileID: 919132149155446097, guid: 82ec6c2590a89b94aa35b706d9a46003, type: 3}
+  - key: tree_palmDetailedTall
+    prefab: {fileID: 919132149155446097, guid: a47e7e9cab98c9f4da733c94d128435a, type: 3}
+  - key: tree_pineDefaultA
+    prefab: {fileID: 919132149155446097, guid: 0808bdb5ace23ea4e9297c2d453a3f43, type: 3}
+  - key: tree_pineRoundA
+    prefab: {fileID: 919132149155446097, guid: 8d2b7ab0df332404eaf50d643c203481, type: 3}
+  - key: tree_pineTallA_detailed
+    prefab: {fileID: 919132149155446097, guid: bd6ce1754d15d3f478a6e25702defde9, type: 3}
+  - key: tree_plateau
+    prefab: {fileID: 919132149155446097, guid: 883f4cdabc9ec8748bbd4ea02d2a5e0c, type: 3}
+  props:
+  - key: BarberShopChair_01
+    prefab: {fileID: 919132149155446097, guid: 524d2657464b4c84c8d85b9121a9af89, type: 3}
+  - key: CashRegister_01
+    prefab: {fileID: 919132149155446097, guid: 402c40ce096a6cb4cb1dfa9949b9e620, type: 3}
+  - key: CoffeeCart_01
+    prefab: {fileID: 919132149155446097, guid: 8e532cdc49cbdfb408948d0449094084, type: 3}
+  - key: concrete_road_barrier
+    prefab: {fileID: 919132149155446097, guid: 73642357111bca64fad8e7e980927021, type: 3}
+  - key: old_tyre
+    prefab: {fileID: 919132149155446097, guid: a625e2c1c9059ee4bb12eac669f51188, type: 3}
+  - key: outdoor_table_chair_set_01
+    prefab: {fileID: 919132149155446097, guid: 04c8bc6a0228e584086241ed93905ba3, type: 3}
+  - key: plastic_jerrycan
+    prefab: {fileID: 919132149155446097, guid: 3ef5539ced9860a439977385c53cdb20, type: 3}
+  - key: street_lamp_01
+    prefab: {fileID: 919132149155446097, guid: 784362baf0585a5478ecc9f9a020f341, type: 3}
+  terrainMaterials:
+  - key: asphalt_01
+    material: {fileID: 2100000, guid: 0f1242205c96673468c00845ee504b58, type: 2}
+  - key: asphalt_snow
+    material: {fileID: 2100000, guid: 9fc4b946559738b4e813a2afba4d59c9, type: 2}
+  - key: aerial_mud_1
+    material: {fileID: 2100000, guid: 25524237ae412f64890f2251e208a02a, type: 2}
+  - key: aerial_sand
+    material: {fileID: 2100000, guid: c7df6763dd3694f4ebee489a2a14de1b, type: 2}
+  - key: aerial_grass_rock
+    material: {fileID: 2100000, guid: e12eb1b249cf54c499723b88ef4c8611, type: 2}
+  - key: aerial_rocks_02
+    material: {fileID: 2100000, guid: c393ae06d23fde14085ca1f9c90434ee, type: 2}
+  - key: bicolour_gravel
+    material: {fileID: 2100000, guid: 09cab8d351e40e248a1333462eea32f2, type: 2}
+  - key: brick_crosswalk
+    material: {fileID: 2100000, guid: 49b5746fb78fda542a0c4aca8c916b2e, type: 2}
+  - key: cobblestone_floor_01
+    material: {fileID: 2100000, guid: d4c507573cd67a945b6d66bf3875acd5, type: 2}
+  packMaterials:
+  - key: mat_vehicles
+    material: {fileID: 2100000, guid: 532893760a3a85a49839f7b7be6039d6, type: 2}
+  - key: mat_characters
+    material: {fileID: 2100000, guid: 9cecd1e6db1d2a048a4c0d9c7762dfb3, type: 2}
+  - key: mat_npcs
+    material: {fileID: 2100000, guid: af758408835c3e54a8aa008e00d6182f, type: 2}
+  - key: mat_roads
+    material: {fileID: 2100000, guid: c0c8aad9a38096341aebe3242997b735, type: 2}
+  - key: mat_shops
+    material: {fileID: 2100000, guid: e589db1acd5023842b927276149580bc, type: 2}
+  - key: mat_bld_com
+    material: {fileID: 2100000, guid: 88bd22a6ef86e60458d369784a4c4fdf, type: 2}
+  - key: mat_bld_sub
+    material: {fileID: 2100000, guid: 5875187db4d167849a1be664c41c0a88, type: 2}
+  - key: mat_bld_ind
+    material: {fileID: 2100000, guid: 5bd15a86597d5b14da0b7d52fcf45df1, type: 2}
+  - key: mat_tankco
+    material: {fileID: 2100000, guid: da548e40e61a7284fb9c5249308021ca, type: 2}
+  - key: mat_boulder_01
+    material: {fileID: 2100000, guid: 8ad2b2b4e2770404c8a6f218f9074fa0, type: 2}
+  - key: mat_barrier
+    material: {fileID: 2100000, guid: be7afe796e455c74ea7b47997eb74b28, type: 2}
+  - key: mat_lamp
+    material: {fileID: 2100000, guid: 6e95d6317004f374995140416f2811ee, type: 2}
+  - key: mat_jerrycan
+    material: {fileID: 2100000, guid: de29c5a89a4fac54ab3f58c44728d16b, type: 2}
+  - key: mat_tyre
+    material: {fileID: 2100000, guid: 6e98c8655f9e6cf49a82e93e55dd8f07, type: 2}
+  - key: mat_fir
+    material: {fileID: 2100000, guid: 9e83cd2bb7dae4b4abccbb01f409e946, type: 2}
+  - key: leafsDark
+    material: {fileID: 2100000, guid: 001b1f318d1b736408a35b75b56aa753, type: 2}
+  - key: leafsGreen
+    material: {fileID: 2100000, guid: 8a9e356ec0afd9a4098a795f7b354dcf, type: 2}
+  - key: leafs
+    material: {fileID: 2100000, guid: 691dfe82329737743a94181fd9b446fe, type: 2}
+  - key: leafsFall
+    material: {fileID: 2100000, guid: bfad284181a9f1f4ea404d384c052ea4, type: 2}
+  - key: woodBarkDark
+    material: {fileID: 2100000, guid: d43ff5eb3f0b1eb41a070a7e7556a9b0, type: 2}
+  - key: woodBark
+    material: {fileID: 2100000, guid: daa7947d56227524c9262f3157d5ab75, type: 2}
+  - key: wood
+    material: {fileID: 2100000, guid: 8e43dbf646e851240acbd70af58bd686, type: 2}
+  - key: rock
+    material: {fileID: 2100000, guid: 49dbdca1bb0bb614fac368791789bf9a, type: 2}
+  - key: stone
+    material: {fileID: 2100000, guid: 2649041dd6525534fa122e29f1fafe5c, type: 2}
+  - key: carTire
+    material: {fileID: 2100000, guid: 4632145700d7f8e488f14b79464fc0df, type: 2}
+  - key: glass
+    material: {fileID: 2100000, guid: 9fd246f196e8b354a884563b99628d7b, type: 2}
+  - key: red
+    material: {fileID: 2100000, guid: 2c199a0d84378cc4f98bb69bbf3553fa, type: 2}
+  - key: grass
+    material: {fileID: 2100000, guid: fea4520ec19f3ef4795d3a118fdbd0d8, type: 2}
+  - key: pylon
+    material: {fileID: 2100000, guid: c182eefc6f047714b8395f07d0053f6e, type: 2}
+  - key: grey
+    material: {fileID: 2100000, guid: f8bf2b28eb12b864aa9efeac5b9178eb, type: 2}
+  - key: _defaultMat
+    material: {fileID: 2100000, guid: 3f02f0d22848c0b46a9a70797a8737ce, type: 2}
+  humanoidRigPrefab: {fileID: 919132149155446097, guid: 6b2e89f848957d24a9d1eaba75de32da, type: 3}
+  humanoidController: {fileID: 9100000, guid: 9a0ce1d78f26b27429e39ca3e34e71da, type: 2}
+  logoTexture: {fileID: 2800000, guid: 71e926606edff3d4eb2cddb7e7c2a043, type: 3}

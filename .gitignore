@@ -1,0 +1,19 @@
+# Ignore third-party APK, installers, archives, and build artifacts
+*.apk
+*.exe
+*.aab
+*.zip
+
+# Unity generated folders
+ApexPeaksUnity/Library/
+ApexPeaksUnity/Temp/
+ApexPeaksUnity/Obj/
+ApexPeaksUnity/Build/
+ApexPeaksUnity/Builds/
+ApexPeaksUnity/Logs/
+ApexPeaksUnity/UserSettings/
+ApexPeaksUnity/TempAssets/
+ApexPeaksUnity/*.csproj
+ApexPeaksUnity/*.sln
+ApexPeaksUnity/.env
+.env

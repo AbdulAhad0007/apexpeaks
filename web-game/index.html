@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Apex Peaks — 3D Off-Road Adventure</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="canvas-container"></div>
+
+  <!-- Top Bar (shared on menu screens) -->
+  <header id="top-bar" class="top-bar hidden">
+    <button id="btn-back" class="icon-btn" aria-label="Back">←</button>
+    <div id="screen-title" class="screen-title">APEX PEAKS</div>
+    <div class="currency-pill">
+      <span class="coin-dot">●</span>
+      <span id="top-coins">0</span>
+    </div>
+  </header>
+
+  <!-- HOME SCREEN -->
+  <section id="screen-home" class="screen active">
+    <div class="home-top">
+      <div class="brand-badge">OFF-ROAD ADVENTURE</div>
+      <div class="currency-pill">
+        <span class="coin-dot">●</span>
+        <span id="home-coins">0</span>
+      </div>
+    </div>
+
+    <div class="home-hero">
+      <h1 class="game-title">APEX <span>PEAKS</span></h1>
+      <p class="game-subtitle" id="home-active-info">Alpine Frontier • Trail SUV</p>
+    </div>
+
+    <div class="home-actions">
+      <button id="btn-play" class="btn-primary">PLAY</button>
+      <div class="home-grid-btns">
+        <button id="btn-worlds" class="btn-secondary">
+          <span class="btn-icon">🗺</span>
+          <span>WORLDS</span>
+        </button>
+        <button id="btn-garage" class="btn-secondary">
+          <span class="btn-icon">🛠</span>
+          <span>GARAGE</span>
+        </button>
+        <button id="btn-settings" class="btn-secondary">
+          <span class="btn-icon">⚙</span>
+          <span>SETTINGS</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORLDS SCREEN -->
+  <section id="screen-worlds" class="screen">
+    <div id="worlds-grid" class="worlds-grid"></div>
+  </section>
+
+  <!-- GARAGE SCREEN -->
+  <section id="screen-garage" class="screen">
+    <div class="garage-layout">
+      <div class="garage-spacer">
+        <div class="garage-vehicle-bar">
+          <button id="garage-prev" class="icon-btn">‹</button>
+          <div class="garage-vehicle-meta">
+            <div id="garage-v-cat" class="v-cat">OFF-ROAD SUV</div>
+            <div id="garage-v-name" class="v-name">Trail SUV</div>
+          </div>
+          <button id="garage-next" class="icon-btn">›</button>
+        </div>
+        <div class="paint-row" id="paint-row"></div>
+        <div class="garage-select-wrap">
+          <button id="btn-select-vehicle" class="btn-primary small">SELECTED</button>
+        </div>
+      </div>
+
+      <aside class="garage-panel">
+        <div class="panel-heading">PERFORMANCE STATS</div>
+        <div id="garage-stats" class="stats-list"></div>
+
+        <div class="panel-heading" style="margin-top: 14px;">UPGRADES</div>
+        <div id="garage-upgrades" class="upgrades-list"></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- SETTINGS SCREEN -->
+  <section id="screen-settings" class="screen">
+    <div class="settings-card">
+      <div class="setting-row">
+        <div>
+          <div class="setting-title">Sound Effects & Engine</div>
+          <div class="setting-sub">Procedural RPM audio & pickups</div>
+        </div>
+        <button id="toggle-sound" class="toggle-btn on">ON</button>
+      </div>
+      <div class="setting-row">
+        <div>
+          <div class="setting-title">Weather Effects</div>
+          <div class="setting-sub">Snow, rain, sandstorm & ash particles</div>
+        </div>
+        <button id="toggle-weather" class="toggle-btn on">ON</button>
+      </div>
+      <div class="setting-row">
+        <div>
+          <div class="setting-title">Reset Progress</div>
+          <div class="setting-sub">Clear coins, unlocks, upgrades & bests</div>
+        </div>
+        <button id="btn-reset-save" class="btn-danger">RESET</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- GAMEPLAY HUD -->
+  <section id="hud" class="hud hidden">
+    <div class="hud-top">
+      <div class="hud-cluster left">
+        <div class="hud-stat">
+          <span class="hud-label">DIST</span>
+          <span id="hud-dist" class="hud-val">0m</span>
+        </div>
+        <div class="hud-stat">
+          <span class="hud-label">BEST</span>
+          <span id="hud-best" class="hud-val">0m</span>
+        </div>
+        <div class="hud-stat coin">
+          <span class="coin-dot">●</span>
+          <span id="hud-coins" class="hud-val">0</span>
+        </div>
+      </div>
+
+      <div class="hud-progress-wrap">
+        <div class="hud-world-label">
+          <span id="hud-world-name">Alpine Frontier</span>
+          <span id="hud-weather-badge" class="weather-pill">Snowstorm</span>
+        </div>
+        <div class="progress-track">
+          <div id="hud-progress-fill" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <div class="hud-cluster right">
+        <button id="btn-cam" class="hud-icon-btn" title="Switch Camera (C)">CAM</button>
+        <button id="btn-reset-run" class="hud-icon-btn" title="Restart (R)">↻</button>
+        <button id="btn-pause" class="hud-icon-btn" title="Pause (Esc)">❚❚</button>
+      </div>
+    </div>
+
+    <div id="hud-toast" class="hud-toast hidden">CHECKPOINT!</div>
+
+    <div class="hud-bottom">
+      <!-- Left controls -->
+      <div class="touch-group">
+        <button id="ctrl-brake" class="pedal-btn brake">
+          <span>BRAKE</span>
+          <small>S / ←</small>
+        </button>
+      </div>
+
+      <!-- Center gauges -->
+      <div class="gauges-panel">
+        <div class="gauge-block">
+          <div class="speed-num" id="hud-speed">0</div>
+          <div class="speed-unit">KM/H</div>
+        </div>
+        <div class="gear-badge" id="hud-gear">1</div>
+        <div class="bars-stack">
+          <div class="bar-row">
+            <span class="bar-lbl">FUEL</span>
+            <div class="bar-track"><div id="bar-fuel" class="bar-fill fuel"></div></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-lbl">NITRO</span>
+            <div class="bar-track"><div id="bar-nitro" class="bar-fill nitro"></div></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-lbl">RPM</span>
+            <div class="bar-track"><div id="bar-rpm" class="bar-fill rpm"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right controls -->
+      <div class="touch-group">
+        <button id="ctrl-nitro" class="nitro-btn">
+          <span>NITRO</span>
+          <small>SHIFT</small>
+        </button>
+        <button id="ctrl-gas" class="pedal-btn gas">
+          <span>GAS</span>
+          <small>W / →</small>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAUSE MODAL -->
+  <div id="modal-pause" class="modal hidden">
+    <div class="modal-card">
+      <h2>PAUSED</h2>
+      <div class="modal-actions">
+        <button id="btn-resume" class="btn-primary small">RESUME</button>
+        <button id="btn-pause-restart" class="btn-secondary">RESTART</button>
+        <button id="btn-pause-home" class="btn-secondary">MAIN MENU</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESULT MODAL -->
+  <div id="modal-result" class="modal hidden">
+    <div class="modal-card result-card">
+      <div id="res-tag" class="res-tag">RUN COMPLETE</div>
+      <h2 id="res-title">FINISH!</h2>
+      <div class="res-stats">
+        <div class="res-box">
+          <span class="hud-label">DISTANCE</span>
+          <strong id="res-dist">0m</strong>
+        </div>
+        <div class="res-box">
+          <span class="hud-label">COINS</span>
+          <strong id="res-coins">+0</strong>
+        </div>
+        <div class="res-box">
+          <span class="hud-label">BONUS</span>
+          <strong id="res-bonus">+0</strong>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <button id="btn-result-retry" class="btn-primary small">DRIVE AGAIN</button>
+        <button id="btn-result-garage" class="btn-secondary">GARAGE</button>
+        <button id="btn-result-home" class="btn-secondary">HOME</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+      }
+    }
+  </script>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
